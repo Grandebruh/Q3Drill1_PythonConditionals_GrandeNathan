@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css"> 
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script> <!-- This is what connects the html and python -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Arithmetique Master</title>
+    <style>
+        body{
+            font-size: 20px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        center{
+            background-color: lightblue;
+            border-radius: 25px;
+        }
+        h1{ 
+            font-size: 30px;
+        }
+        div{
+            font-size: 30px;
+        }
+        h2{
+            font-size: 25px;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+    <br><br>
+    <center>
+    <h1>Grade Calculator</h1>   
+        <br>
+        <h2>*Your average score is above, and below is if you passed or not*</h2>
+        <br>
+        
+        <p>Score 1:</p>
+    <input type="text" id="input1" placeholder="enter a score">
+      <br><br>
+        <p>Score 2:</p>
+    <input type="text" id="input2" placeholder="enter a score">
+      <br><br>
+    
+     <button type="submit" py-click="adding_numbers">Check Score
+    </button>
+       <br>
+    <div id="output1"></div>
+    <div id="output2"></div>
+    </center>
+    
+
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
